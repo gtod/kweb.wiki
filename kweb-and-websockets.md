@@ -32,6 +32,8 @@ See https://news.ycombinator.com/item?id=10816199:
 On my current project I'm using server-sent-events (SSE) for single-duplex pushing to the client. I'm using AJAX calls for the other direction. So far the experience has been awesome. Very light-weight and performant. Just a dozen lines of code on the client with no framework.
 Caveat: Doesn't work with IE. A polyfill is required. I am very lucky on this project that I don't need to support IE.
 
+Also see https://github.com/fanout/websockhop for a JS library that tries to make websockets more robust.
+
 ### The protocol
 
 Rather than composing JS strings on the server and sending them down to the client for `eval` is it sensible to define a messaging protocol that facilitates browser DOM mutation (client) and event communication (server)?  Is that the entire picture of what it would need to do?

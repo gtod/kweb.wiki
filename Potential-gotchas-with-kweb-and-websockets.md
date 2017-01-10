@@ -2,7 +2,7 @@
 
 What I want to do is use kweb for a production website to accept hire care bookings.  I have been building an SPA in kotlin, graphql-java, JOOQ on the backend and JavaScript, apollo-client, react on the frontend.
 
-kweb facilitates writing "most" of what would be built in JS and React above in Kotlin.  It does this by using a websocket to the client which can then directly mutate the browser DOM to create whatever view we want the client to see.  Wiring about JS events to send messages back to the server completes the picture (maybe incomplete in my current understanding) of how kweb should be used to build an SPA.
+kweb facilitates writing "most" of what would be built in JS and React above in Kotlin.  It does this by using a websocket to the client which can then directly mutate the browser DOM to create whatever view we want the client to see.  Wiring JS events to send messages back to the server completes the picture (maybe incomplete in my current understanding) of how kweb should be used to build an SPA.
 
 ## Issues
 
@@ -10,7 +10,7 @@ See [WebSockets: caution required](https://news.ycombinator.com/item?id=10811838
 
 ### Flaky client websocket connections
 
-Especially over mobile when the user loses their office wifi and reverts to 4g or 3G.  What will happen in kweb?  How robust can the kweb client/server websocket channel be made?
+Especially over mobile when the user loses their office wifi and reverts to 4G or 3G.  What will happen in kweb?  How robust can the kweb client/server websocket channel be made?
 
 ### Use Server Sent Events instead
 

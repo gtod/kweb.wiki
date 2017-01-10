@@ -6,7 +6,7 @@ The server handles them with async/await from the upcoming Kotlin 1.1.
 
 ## My use case
 
-I would want to use kweb for a production website to accept hire care bookings.  I have been building this as an SPA in kotlin, graphql-java, JOOQ on the backend and JavaScript, apollo-client, react on the frontend.
+I would want to use kweb for a production website to accept hire car bookings.  I have been building this as an SPA in kotlin, graphql-java, JOOQ on the backend and JavaScript, apollo-client, react on the frontend.
 
 Right now kweb is too new to change course and the booking project must proceed using the current stack.  But is kweb viable for future projects?
 

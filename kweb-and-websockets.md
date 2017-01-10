@@ -26,6 +26,12 @@ In the current stack the app state sits in a store managed by apollo client full
 
 WebSockets do not have a great reputation for staying reliably open especially with clients on mobile phones moving about.  By moving away from the request/response AJAX model (which apollo client) uses we open ourselves up to comms problems in our clients that will be hard to diagnose and/or fix.  How robust can the kweb client/server websocket channel be made?  Does it have to be websockets?  Can we have fallback to other comms methods?
 
+See https://news.ycombinator.com/item?id=10816199:
+
+> I've used websockets in several projects now. They are more problematic than I originally thought they would be.
+On my current project I'm using server-sent-events (SSE) for single-duplex pushing to the client. I'm using AJAX calls for the other direction. So far the experience has been awesome. Very light-weight and performant. Just a dozen lines of code on the client with no framework.
+Caveat: Doesn't work with IE. A polyfill is required. I am very lucky on this project that I don't need to support IE.
+
 ### The protocol
 
 Rather than composing JS strings on the server and sending them down to the client for `eval` is it sensible to define a messaging protocol that facilitates browser DOM mutation (client) and event communication (server)?  Is that the entire picture of what it would need to do?

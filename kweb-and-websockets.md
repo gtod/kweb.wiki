@@ -38,6 +38,10 @@ Also see https://github.com/fanout/websockhop for a JS library that tries to mak
 
 Rather than composing JS strings on the server and sending them down to the client for `eval` is it sensible to define a messaging protocol that facilitates browser DOM mutation (client) and event communication (server)?  Is that the entire picture of what it would need to do?
 
+### Behaviour on Ctrl-R
+
+When the browser user hits refresh, they are asking the server to server up their page again.  Whatever series of DOM mutations we have gone thru to get them there will have to be redone...  So the server side needs to be organized to handle this gracefully.
+
 ## Other potential gotchas (unorganized)
 
 See [WebSockets: caution required](https://news.ycombinator.com/item?id=10811838) and [You might not need a websocket](https://news.ycombinator.com/item?id=8015399).  Some of the issues discussed in both the articles and accompanying hacker news discussions follow.
